@@ -12,27 +12,35 @@ Nix · Arch · Hyprland · Python · Shell
 ## ⭐ Projects worth a look
 
 **Tools**
+- ⌨️ **[tak0-layout](https://github.com/tak0dan/QoL-Script-For-Hyprland-By-Tak00/tree/main/layout-tracker)**: per-window keyboard layouts for Hyprland that learn from how you use them. It tracks time per layout per app, saves the percentages live, and opens new windows in the layout you'd pick. Installs with one command as a systemd service
 - 📦 **[UNI-pkg-manager](https://github.com/tak0dan/UNI-pkg-manager)**: one `uni install` that resolves to the right package on whatever distro you're on
-- 🛒 **[sunshine-store](https://github.com/tak0dan/sunshine-store)**: app store for Arch. One search across pacman, AUR, Flatpak, AppImage and Snap, duplicates merged into one card
 - 🧙 **[Nixorcist](https://github.com/tak0dan/Nixorcist)** / **[nixorcist-py](https://github.com/tak0dan/nixorcist-py)**: declarative NixOS package management and configuration promotion
 - 🛡️ **[suspcheck](https://github.com/tak0dan/suspcheck)**: jurisdiction- and sanctions-aware supply chain risk filter for AUR and makepkg
-- ⌨️ **[QoL scripts for Hyprland](https://github.com/tak0dan/QoL-Script-For-Hyprland-By-Tak00)**: my everyday scripts, e.g. per-window keyboard layout switching
+- 🚀 **[Autodispatch](https://github.com/tak0dan/QoL-Script-For-Hyprland-By-Tak00)**: puts apps on the right workspace at startup when Hyprland gets it wrong
 
-**Configs and desktops**
+**NixOS**
 - ❄️ **[Tak_OS](https://github.com/tak0dan/Tak_OS)**: modular, declarative NixOS configuration
-- 🎨 **[Sunshine_end4_Dots](https://github.com/tak0dan/Sunshine_end4_Dots)**: one-line installer for end-4's Hyprland dots plus my patch, with wallpaper-driven themes for btop, Spotify and icons
-- 🪟 **[Hyprland-Dots-By-JaK00L](https://github.com/tak0dan/Hyprland-Dots-By-JaK00L)**: my fork of JaKooLit's Hyprland dots, used for local testing
+- 🗂️ **[My_Working_Dump](https://github.com/tak0dan/My_Working_Dump)**: my personal modular NixOS config (WtfOS)
 
 **Games and web**
 - 🗼 **[lotus-game](https://github.com/tak0dan/lotus-game)**: *The Tower Game*, a deterministic territorial strategy game with a rules engine, AI, printable cards and 3D models
 - 🐘 **[cars-crud-php-mysql](https://github.com/tak0dan/cars-crud-php-mysql)**: PHP + MySQL CRUD with a live in-browser demo
-- ♟️ **[1DAW_Chess](https://github.com/tak0dan/1DAW_Chess)** and **[ValenbisiAPI](https://github.com/tak0dan/ValenbisiAPI26T1v2_1)**: Java projects from my studies
+- 🧾 **[Ingama_Invoice](https://github.com/tak0dan/Ingama_Invoice)**, 🥃 **[liqueur-calculator-](https://github.com/tak0dan/liqueur-calculator-)**, 🌐 **[tak0dan.github.io](https://github.com/tak0dan/tak0dan.github.io)**: small web projects
+- ♟️ **[1DAW_Chess](https://github.com/tak0dan/1DAW_Chess)** and 🚲 **[ValenbisiAPI](https://github.com/tak0dan/ValenbisiAPI26T1v2_1)**: Java projects from my studies
 
-## 🌞 In progress: Sunshine OS
+## 🌞 Sunshine OS (in progress)
 
-An Arch-based distro (archiso, Calamares, Plasma live session, Hyprland desktop) I'm building alongside the tools above. **It's not stable yet**, so treat it as a work in progress: [SunshineOS](https://github.com/tak0dan/SunshineOS) · [repo](https://github.com/tak0dan/sunshineos-repo) · [assets](https://github.com/tak0dan/sunshineos-assets) · [site](https://tak0dan.github.io/sunshineos-site/)
+An Arch-based distro with a Hyprland desktop that takes its colors from your wallpaper. It's **one project split across several repositories**, and it isn't stable yet, so treat it as a work in progress.
 
-*Note: the repos are a lot newer than this profile. Most of the projects above were started in the last few months.*
+| Part | Repository |
+|---|---|
+| The distro: archiso, Calamares installer, Plasma live session | [SunshineOS](https://github.com/tak0dan/SunshineOS) |
+| pacman repository and Arch-to-Sunshine conversion | [sunshineos-repo](https://github.com/tak0dan/sunshineos-repo) |
+| Themes, widgets and visual configs | [sunshineos-assets](https://github.com/tak0dan/sunshineos-assets) |
+| Hyprland theme: dots and the end-4 based setup | [Sunshine_Hyprland_Dots](https://github.com/tak0dan/Sunshine_Hyprland_Dots) · [Sunshine_end4_Dots](https://github.com/tak0dan/Sunshine_end4_Dots) |
+| Wallpapers | [Sunshine_Hyprland_Wallpapers](https://github.com/tak0dan/Sunshine_Hyprland_Wallpapers) |
+| App store for Arch: pacman, AUR, Flatpak, AppImage, Snap in one search | [sunshine-store](https://github.com/tak0dan/sunshine-store) |
+| Website | [sunshineos-site](https://tak0dan.github.io/sunshineos-site/) |
 
 ---
 
