@@ -1,5 +1,42 @@
 # 👋 Hey, I'm tak0dan
 
+<div align="center">
+
+**Linux tinkerer building desktops, package tooling and system automation.**
+Nix · Arch · Hyprland · Python · Shell
+
+<a href="https://github.com/tak0dan?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/repos-30%2B-24292e?style=for-the-badge&logo=github"></a>
+
+</div>
+
+## ⭐ Projects worth a look
+
+**Tools**
+- 📦 **[UNI-pkg-manager](https://github.com/tak0dan/UNI-pkg-manager)**: one `uni install` that resolves to the right package on whatever distro you're on
+- 🛒 **[sunshine-store](https://github.com/tak0dan/sunshine-store)**: app store for Arch. One search across pacman, AUR, Flatpak, AppImage and Snap, duplicates merged into one card
+- 🧙 **[Nixorcist](https://github.com/tak0dan/Nixorcist)** / **[nixorcist-py](https://github.com/tak0dan/nixorcist-py)**: declarative NixOS package management and configuration promotion
+- 🛡️ **[suspcheck](https://github.com/tak0dan/suspcheck)**: jurisdiction- and sanctions-aware supply chain risk filter for AUR and makepkg
+- ⌨️ **[QoL scripts for Hyprland](https://github.com/tak0dan/QoL-Script-For-Hyprland-By-Tak00)**: my everyday scripts, e.g. per-window keyboard layout switching
+
+**Configs and desktops**
+- ❄️ **[Tak_OS](https://github.com/tak0dan/Tak_OS)**: modular, declarative NixOS configuration
+- 🎨 **[Sunshine_end4_Dots](https://github.com/tak0dan/Sunshine_end4_Dots)**: one-line installer for end-4's Hyprland dots plus my patch, with wallpaper-driven themes for btop, Spotify and icons
+- 🪟 **[Hyprland-Dots-By-JaK00L](https://github.com/tak0dan/Hyprland-Dots-By-JaK00L)**: my fork of JaKooLit's Hyprland dots, used for local testing
+
+**Games and web**
+- 🗼 **[lotus-game](https://github.com/tak0dan/lotus-game)**: *The Tower Game*, a deterministic territorial strategy game with a rules engine, AI, printable cards and 3D models
+- 🐘 **[cars-crud-php-mysql](https://github.com/tak0dan/cars-crud-php-mysql)**: PHP + MySQL CRUD with a live in-browser demo
+- ♟️ **[1DAW_Chess](https://github.com/tak0dan/1DAW_Chess)** and **[ValenbisiAPI](https://github.com/tak0dan/ValenbisiAPI26T1v2_1)**: Java projects from my studies
+
+## 🌞 In progress: Sunshine OS
+
+An Arch-based distro (archiso, Calamares, Plasma live session, Hyprland desktop) I'm building alongside the tools above. **It's not stable yet**, so treat it as a work in progress: [SunshineOS](https://github.com/tak0dan/SunshineOS) · [repo](https://github.com/tak0dan/sunshineos-repo) · [assets](https://github.com/tak0dan/sunshineos-assets) · [site](https://tak0dan.github.io/sunshineos-site/)
+
+*Note: the repos are a lot newer than this profile. Most of the projects above were started in the last few months.*
+
+---
+
+
 💻 Linux enjoyer | system tinkerer | automation gremlin  
 🦊 UwU/OwO pronouns apparently
 
