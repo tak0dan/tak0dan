@@ -13,7 +13,7 @@ Nix · Arch · Hyprland · Python · Shell
 
 **Tools**
 - ⌨️ **[tak0-layout](https://github.com/tak0dan/QoL-Script-For-Hyprland-By-Tak00/tree/main/layout-tracker)**: per-window keyboard layouts for Hyprland that learn from how you use them. It tracks time per layout per app, saves the percentages live, and opens new windows in the layout you'd pick. Installs with one command as a systemd service
-- 📦 **[UNI-pkg-manager](https://github.com/tak0dan/UNI-pkg-manager)**: one `uni install` that resolves to the right package on whatever distro you're on. Current: 0.5.1
+- 📦 **[UNI-pkg-manager](https://github.com/tak0dan/UNI-pkg-manager)**: one `uni install` that resolves to the right package on whatever distro you're on. Current: 0.6.0
 - 🧙 **[Nixorcist](https://github.com/tak0dan/Nixorcist)** / **[nixorcist-py](https://github.com/tak0dan/nixorcist-py)**: declarative NixOS package management and configuration promotion
 - 🛡️ **[suspcheck](https://github.com/tak0dan/suspcheck)**: jurisdiction- and sanctions-aware supply chain risk filter for AUR and makepkg
 - 🚀 **[Autodispatch](https://github.com/tak0dan/QoL-Script-For-Hyprland-By-Tak00)**: puts apps on the right workspace at startup when Hyprland gets it wrong
@@ -32,18 +32,18 @@ Nix · Arch · Hyprland · Python · Shell
 
 An Arch-based distro with a Hyprland desktop that takes its colors from your wallpaper. It's **one project split across several repositories**, and it isn't stable yet, so treat it as a work in progress.
 
-Newest published ISO: **[13.4.7.1.7](https://github.com/tak0dan/SunshineOS/releases/tag/v13.4.7.1.7-release-2026-11-22)**. Version 1.8 is in install testing and not released yet.
+Newest ISO: **[13.4.7.1.8](https://github.com/tak0dan/SunshineOS/releases/tag/v13.4.7.1.8-release-2026-12-03)** ([download](https://tak0dan.github.io/sunshineos-site/)).
 
 | Part | Repository |
 |---|---|
 | The distro: archiso, Calamares installer, Plasma live session | [SunshineOS](https://github.com/tak0dan/SunshineOS) |
 | Signed pacman repository (`repo-2026`) and Arch-to-Sunshine conversion | [sunshineos-repo](https://github.com/tak0dan/sunshineos-repo) |
 | Tools that installed systems pull themselves, signed (`tools-2026`) | [sunshine-tools](https://github.com/tak0dan/sunshine-tools) |
-| Plasma 6 Global Theme and wallpapers, 4.1.0 | [sunshine-plasma-theme](https://github.com/tak0dan/sunshine-plasma-theme) |
+| Plasma 6 Global Theme and wallpapers, 4.1.1 | [sunshine-plasma-theme](https://github.com/tak0dan/sunshine-plasma-theme) |
 | Themes, widgets and visual configs | [sunshineos-assets](https://github.com/tak0dan/sunshineos-assets) |
 | Hyprland theme: dots and the end-4 based setup | [Sunshine_Hyprland_Dots](https://github.com/tak0dan/Sunshine_Hyprland_Dots) · [Sunshine_end4_Dots](https://github.com/tak0dan/Sunshine_end4_Dots) |
 | Wallpapers | [Sunshine_Hyprland_Wallpapers](https://github.com/tak0dan/Sunshine_Hyprland_Wallpapers) |
-| App store on the UNI engine, for Linux and Windows: native packages, AUR, Flatpak, AppImage, Snap in one search. 0.9.2, [on the AUR](https://aur.archlinux.org/packages/sunshine-store) | [sunshine-store](https://github.com/tak0dan/sunshine-store) |
+| App store on the UNI engine, for Linux and Windows: native packages, AUR, Flatpak, AppImage, Snap in one search. 0.10.0, [on the AUR](https://aur.archlinux.org/packages/sunshine-store) | [sunshine-store](https://github.com/tak0dan/sunshine-store) |
 | Upgrade in place 1.1.0 · restore points 0.1.1 · migration engine 1.1.0 | [sunshine-upgrade](https://github.com/tak0dan/sunshine-upgrade) · [sunshine-snapshot](https://github.com/tak0dan/sunshine-snapshot) · [sunshine-evolution](https://github.com/tak0dan/sunshine-evolution) |
 | One set of settings for several desktops 1.1.0 · hand-over to upstream packages 0.4.0 | [sunshine-unison](https://github.com/tak0dan/sunshine-unison) · [sunshine-handoff](https://github.com/tak0dan/sunshine-handoff) |
 | Update trust: keyring 2026.12.01 · key rotation 1.0.0 | [sunshine-keyring](https://github.com/tak0dan/sunshine-keyring) · [repo-keys](https://github.com/tak0dan/repo-keys) |
