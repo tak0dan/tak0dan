@@ -13,7 +13,7 @@ Nix · Arch · Hyprland · Python · Shell
 
 **Tools**
 - ⌨️ **[tak0-layout](https://github.com/tak0dan/QoL-Script-For-Hyprland-By-Tak00/tree/main/layout-tracker)**: per-window keyboard layouts for Hyprland that learn from how you use them. It tracks time per layout per app, saves the percentages live, and opens new windows in the layout you'd pick. Installs with one command as a systemd service
-- 📦 **[UNI-pkg-manager](https://github.com/tak0dan/UNI-pkg-manager)**: one `uni install` that resolves to the right package on whatever distro you're on. Current: 0.6.0
+- 📦 **[UNI-pkg-manager](https://github.com/tak0dan/UNI-pkg-manager)**: one `uni install` that resolves to the right package on whatever distro you're on. Current: 0.8.8
 - 🧙 **[Nixorcist](https://github.com/tak0dan/Nixorcist)** / **[nixorcist-py](https://github.com/tak0dan/nixorcist-py)**: declarative NixOS package management and configuration promotion
 - 🛡️ **[suspcheck](https://github.com/tak0dan/suspcheck)**: jurisdiction- and sanctions-aware supply chain risk filter for AUR and makepkg
 - 🚀 **[Autodispatch](https://github.com/tak0dan/QoL-Script-For-Hyprland-By-Tak00)**: puts apps on the right workspace at startup when Hyprland gets it wrong
@@ -30,9 +30,9 @@ Nix · Arch · Hyprland · Python · Shell
 
 ## 🌞 Sunshine OS (in progress)
 
-An Arch-based desktop OS with KDE Plasma and Hyprland, wallpaper-derived colours, Btrfs snapshots, recovery tools and a unified app store. Its installer offers several purpose-built **suns**: Sol for everyday use, Sirius with declarative Nix setup, Betelgeuse with a SteamOS-style read-only system, Capella for development, Polaris for privacy-focused XFCE, and Canopus for SunshineOS developers. Betelgeuse also has optional **moons** for work (Luna), gaming (Io), development (Titan), content creation (Europa), study (Ganymede), media (Triton), and homelab/cloud (Antares). The project spans multiple repositories and is still in progress.
+SunshineOS combines KDE Plasma and Hyprland, wallpaper-derived colours, Btrfs snapshots, recovery tools, and a unified app store. Its Starmap maps ten purpose-built **suns**: Sol for everyday use; Sirius for declarative Nix package management on Arch; Betelgeuse for an immutable, SteamOS-style setup; Capella for development; Polaris for privacy-focused XFCE; Canopus for SunshineOS development; Eliz for a friendly, recovery-focused experience; and Eirwen, a pure NixOS installation that needs internet access. Priorus and Midra are preview suns while their installation paths are being completed. Betelgeuse has optional **moons** for work (Luna), gaming (Io), development (Titan), content creation (Europa), study (Ganymede), media (Triton), and homelab/cloud (Antares). The project spans multiple repositories and remains in active development.
 
-Newest ISO: **[13.4.7.1.16 · Standard · Zstd 15](https://github.com/tak0dan/SunshineOS/releases/tag/v13.4.7.1.16-release-2026-12-12)** ([download](https://tak0dan.github.io/sunshineos-site/)). Also available: [Compact · Zstd 22](https://github.com/tak0dan/SunshineOS/releases/tag/v13.4.7.1.16-release-2026-12-12-compact), [Performance · Zstd 11](https://github.com/tak0dan/SunshineOS/releases/tag/v13.4.7.1.16-release-2026-12-12-performance), and [Alpha · Zstd 1](https://github.com/tak0dan/SunshineOS/releases/tag/v13.4.7.1.16-testing-2026-12-12-alpha) for testing.
+Newest published ISO: **[13.4.8.1.17 · Standard · Zstd 15](https://github.com/tak0dan/SunshineOS/releases/tag/v13.4.8.1.17-release-2026-12-14)** ([download](https://tak0dan.github.io/sunshineos-site/)). Also available: [Compact · Zstd 22](https://github.com/tak0dan/SunshineOS/releases/tag/v13.4.8.1.17-release-2026-12-14-compact), [Performance · Zstd 11](https://github.com/tak0dan/SunshineOS/releases/tag/v13.4.8.1.17-release-2026-12-14-performance), and [Alpha · Zstd 1](https://github.com/tak0dan/SunshineOS/releases/tag/v1.17-testing-2026-12-14-alpha) for testing.
 
 | Part | Repository |
 |---|---|
@@ -42,8 +42,8 @@ Newest ISO: **[13.4.7.1.16 · Standard · Zstd 15](https://github.com/tak0dan/Su
 | Plasma 6 Global Theme and wallpapers, 4.1.6 | [sunshine-plasma-theme](https://github.com/tak0dan/sunshine-plasma-theme) |
 | Themes, widgets and visual configs | [sunshineos-assets](https://github.com/tak0dan/sunshineos-assets) |
 | Hyprland theme: dots and the end-4 based setup | [Sunshine_Hyprland_Dots](https://github.com/tak0dan/Sunshine_Hyprland_Dots) · [Sunshine_end4_Dots](https://github.com/tak0dan/Sunshine_end4_Dots) |
-| Wallpapers | [Sunshine_Hyprland_Wallpapers](https://github.com/tak0dan/Sunshine_Hyprland_Wallpapers) |
-| App store on the UNI engine, for Linux and Windows: native packages, AUR, Flatpak, AppImage, Snap in one search. 0.12.10, [on the AUR](https://aur.archlinux.org/packages/sunshine-store) | [sunshine-store](https://github.com/tak0dan/sunshine-store) |
+| Wallpapers and Sun art | [sunshineos-wallpapers](https://github.com/tak0dan/sunshineos-wallpapers) |
+| App store on the UNI engine, for Linux and Windows: native packages, AUR, Flatpak, AppImage, Snap in one search. 0.12.16, [on the AUR](https://aur.archlinux.org/packages/sunshine-store-git) | [sunshine-store](https://github.com/tak0dan/sunshine-store) |
 | Upgrade in place 1.1.0 · restore points 0.1.1 · migration engine 1.1.0 | [sunshine-upgrade](https://github.com/tak0dan/sunshine-upgrade) · [sunshine-snapshot](https://github.com/tak0dan/sunshine-snapshot) · [sunshine-evolution](https://github.com/tak0dan/sunshine-evolution) |
 | One set of settings for several desktops 1.1.0 · hand-over to upstream packages 0.4.0 | [sunshine-unison](https://github.com/tak0dan/sunshine-unison) · [sunshine-handoff](https://github.com/tak0dan/sunshine-handoff) |
 | Update trust: keyring 2026.12.12 · key rotation 1.0.0 | [sunshine-keyring](https://github.com/tak0dan/sunshine-keyring) · [repo-keys](https://github.com/tak0dan/repo-keys) |
